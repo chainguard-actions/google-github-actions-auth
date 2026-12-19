@@ -2,15 +2,15 @@
   "owner": "google-github-actions",
   "repo": "auth",
   "version": "v3",
-  "commit_sha": "7c6bc770dae815cd3e89ee6cdf493a5fab2cc093",
+  "commit_sha": "9f7340860df7cdfaba9f643d21e26ff0024a5e77",
   "url": "https://github.com/google-github-actions/auth",
   "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
   "dist_artifact": {
-    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/google-github-actions/auth/v3/sha256-5f30754939fbaa11034042fc01fc2bd4cf363243c76100f5796298f9cd2f7a22.tar.gz",
-    "sha256": "5f30754939fbaa11034042fc01fc2bd4cf363243c76100f5796298f9cd2f7a22",
-    "size_bytes": 384822
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/google-github-actions/auth/v3/sha256-934352331f416d9c721becc7fe02b20a992fe71ace4c52d8bad67ac3573852da.tar.gz",
+    "sha256": "934352331f416d9c721becc7fe02b20a992fe71ace4c52d8bad67ac3573852da",
+    "size_bytes": 385385
   }
 }
